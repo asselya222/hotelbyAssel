@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_light">#F5F5F0</color>   <!-- светло-кремовый фон -->
+    <color name="background_dark">#2C2C2C</color>    <!-- тёмный фон (если нужен тёмный режим) -->
+    <color name="primary_red">#8B0000</color>        <!-- глубокий красный, основные кнопки -->
+    <color name="accent_red">#BF1922</color>    <!-- вторичный текст (подписи, описания) -->
+    <color name="neutral_white">#FFF2DE</color>      <!-- белый для контраста -->
+    <color name="gold_accent">#C0A060</color>
+    <color name="gray">#666666</color>
+    <color name="green">#2E7D32</color>
+    <color name="gold">#C9A227</color>
+    <color name="heart_red">#E53935</color>
+    <color name="red">#D32F2F</color>
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_dark_blue">#1976D2</color>
+    <color name="primary_light_blue">#BBDEFB</color>
+    <color name="primary_very_light_blue">#E3F2FD</color>
+    <!-- Градиентные цвета -->
+    <color name="gradient_start">#2196F3</color>
+    <color name="gradient_mid">#42A5F5</color>
+    <color name="gradient_end">#64B5F6</color>
+    <color name="gradient_light_start">#BBDEFB</color>
+    <color name="gradient_light_end">#E3F2FD</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+    <!-- Акцентные цвета -->
+    <color name="accent_blue">#2962FF</color>
+    <color name="accent_light_blue">#82B1FF</color>
+</resources>

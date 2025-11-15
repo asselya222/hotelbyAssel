@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">hotelbyAssel</string>
+
+    <!-- Описания баннеров для ViewPager2 -->
+    <string name="ic_home_banner_1">Баннер 1 — Добро пожаловать в Assel Hotel</string>
+    <string name="ic_home_banner_2">Баннер 2 — Уютные номера и современный интерьер</string>
+    <string name="ic_home_banner_3">Баннер 3 — Насладитесь комфортом и сервисом</string>
+    <string name="ic_home_banner_4">Баннер 4 — Отличное расположение в центре города</string>
+    <string name="ic_home_banner_5">Баннер 5 — Ваш отдых начинается здесь</string>
+    <string name="profile_image">Profile image</string>
+    <string name="profile">Profile</string>
+    <string name="fav">Favorite</string>
+    <string-array name="booking_status_filter">
+        <item>Барлығы</item>
+        <item>Күтілуде</item>
+        <item>Расталды</item>
+        <item>Бас тартылды</item>
+    </string-array>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_circle"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/btn_primary"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HotelbyAssel">
+
+        <!-- Главная активность - Intro -->
+        <activity
+            android:name=".IntroActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Активности аутентификации -->
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".SignUpActivity" />
+
+        <!-- Основные активности -->
+        <activity android:name=".MainActivity" />
+        <activity android:name=".StandardRoomActivity" />
+        <activity android:name=".DeluxeRoomActivity" />
+        <activity android:name=".LuxuryRoomActivity" />
+
+        <!-- Активности профиля -->
+        <activity android:name=".EditProfileActivity" />
+        <activity android:name=".ContactsActivity" />
+
+        <!-- Активности бронирования -->
+        <activity android:name=".RoomDetailsActivity1"/>
+        <activity android:name=".BookingActivity1" />
+
+        <!-- Активность для импорта данных (временная) -->
+        <activity
+            android:name=".DataImporterActivity"
+            android:exported="false" />
+        <!-- Активности административной панели -->
+        <activity
+            android:name=".AdminLoginActivity"
+            android:label="Әкімші кіруі"
+            android:theme="@style/Theme.HotelByAssel" />
+        <activity
+            android:name=".AdminMainActivity"
+            android:label="Әкімші басқару панелі"
+            android:theme="@style/Theme.HotelByAssel" />
+        <activity
+            android:name=".AdminActivity"
+            android:label="Брондарды басқару"
+            android:theme="@style/Theme.HotelByAssel" />
+        <activity
+            android:name=".UserManagementActivity"
+            android:label="Пайдаланушыларды басқару"
+            android:theme="@style/Theme.HotelByAssel" />
+        <activity
+            android:name=".RoomManagementActivity"
+            android:label="Бөлмелерді басқару"
+            android:theme="@style/Theme.HotelByAssel" />
+        <activity
+            android:name=".BroadcastActivity"
+            android:label="Хабарландырулар"
+            android:theme="@style/Theme.HotelByAssel" />
+        <activity
+            android:name=".ReportsActivity"
+            android:label="Есептер"
+            android:theme="@style/Theme.HotelByAssel" />
+
+    </application>
+</manifest>

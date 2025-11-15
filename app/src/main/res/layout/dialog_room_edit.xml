@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Room Image Upload -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Бөлме суреті"
+            android:layout_marginBottom="4dp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnUploadImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Суретті жүктеу"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="@color/primary_blue" />
+
+        <ImageView
+            android:id="@+id/ivRoomImage"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center_horizontal"
+            android:scaleType="centerCrop"
+            android:background="@color/gray"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Бөлме суреті" />
+
+        <!-- Room Name -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Бөлме атауы"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRoomName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Бөлме атауын енгізіңіз" />
+
+        <!-- Room Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сипаттама"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRoomDescription"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="top"
+            android:hint="Бөлме сипаттамасы"
+            android:inputType="textMultiLine" />
+
+        <!-- Room Type -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Бөлме түрі"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerRoomType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Price -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Баға (тг)"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRoomPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Бағаны енгізіңіз"
+            android:inputType="number" />
+
+        <!-- Capacity -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сыйымдылық (адам)"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRoomCapacity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Сыйымдылықты енгізіңіз"
+            android:inputType="number" />
+
+        <!-- Rating -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Рейтинг (0-5)"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRoomRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="0.0 - 5.0"
+            android:inputType="numberDecimal" />
+
+        <!-- Amenities -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Үйлесімділіктер (үтірмен бөліңіз)"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRoomAmenities"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Wi-Fi, TV, Кондиционер, ..."
+            android:inputType="textMultiLine" />
+
+        <!-- Admin Notes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Әкімші ескертпелері"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etAdminNotes"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="top"
+            android:hint="Ішкі ескертпелер"
+            android:inputType="textMultiLine" />
+
+        <!-- Switches -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Visible Switch -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Көрсету"
+                    android:textStyle="bold" />
+
+                <Switch
+                    android:id="@+id/switchVisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true" />
+
+            </LinearLayout>
+
+            <!-- Featured Switch -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Таңдаулы"
+                    android:textStyle="bold" />
+
+                <Switch
+                    android:id="@+id/switchFeatured"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="false" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

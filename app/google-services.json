@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767726741829",
+    "project_id": "hotelbyassel-63ddb",
+    "storage_bucket": "hotelbyassel-63ddb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767726741829:android:b0e47ff726c22db942762c",
+        "android_client_info": {
+          "package_name": "com.example.hotelbyassel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYnVRpVedaI6wrJrtN5IDJYbbvwS5hJpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
